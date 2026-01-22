@@ -125,7 +125,7 @@ DATA = {
             "summary": "A physics-based game built with Construct 3 including AdMob and Facebook sharing integrations.",
             "stack": ["Construct 3", "AdMob", "Facebook OAuth"],
             "contribution": "Game design, ad integration, and social sharing implementation.",
-            "image": "/static/projects/TrashTamer.png",
+            "image": "/static/projects/trash.jpg",
             "repo": "https://github.com/YovenBlast/Trash_Tamer_Homepage",
             "demo": "",
             "video_url": "",  # TODO: Add GitHub video URL
@@ -137,7 +137,7 @@ DATA = {
             "summary": "Butane gas detection using MQ4 sensor and ESP8266 with LED alerts and Firebase logging.",
             "stack": ["ESP8266", "MQ4", "Firebase"],
             "contribution": "Wiring, threshold logic, and cloud logging. Provided code to trigger LED on detection.",
-            "image": "/static/projects/butane.jpg",
+            "image": "/static/projects/mq4.jpg",
             "repo": "https://github.com/YovenBlast/app_C-",
             "demo": "",
             "video_url": "",  # TODO: Add GitHub video URL
@@ -149,7 +149,7 @@ DATA = {
             "summary": "A console-based Java application that validates dates, detects leap years, and automatically adjusts time when adding hours, minutes, or seconds.",
             "stack": ["Java", "Scanner", "Algorithms"],
             "contribution": "Built full date-time logic: leap year detection, input validation, automatic rollover of time and date.",
-            "image": "/static/projects/DateTime.webp",
+            "image": "/static/projects/java1.jpg",
             "repo": "https://github.com/YovenBlast/app_java",
             "demo": "",
             "video_url": "",  # TODO: Add GitHub video URL
@@ -278,6 +278,17 @@ BASE_HTML = '''
       }
 
       .card-body h5 {
+        color: var(--text-primary) !important;
+      }
+
+      /* Hero section text colors */
+      .hero h1,
+      .hero .display-6 {
+        color: var(--text-primary) !important;
+      }
+
+      .hero p,
+      .hero .hero-summary {
         color: var(--text-primary) !important;
       }
 
@@ -486,7 +497,7 @@ BASE_HTML = '''
 INDEX_HTML = '''
 {% extends 'base' %}
 {% block content %}
-<section class="hero text-center text-light">
+<section class="hero text-center">
   <div class="row align-items-center">
     <div class="col-md-4 text-md-start text-center" data-aos="fade-right">
       <img src="{{ data.profile_image }}" alt="profile" class="profile-img mb-3">
@@ -494,7 +505,7 @@ INDEX_HTML = '''
     <div class="col-md-8" data-aos="fade-left">
       <h1 class="display-6">{{ data.name }}</h1>
       <p class="lead accent">{{ data.title }}</p>
-      <p style="max-width:760px;">{{ data.summary }}</p>
+      <p class="hero-summary" style="max-width:760px;">{{ data.summary }}</p>
       <p>
         <a class="btn btn-outline-light me-2" href="mailto:{{ data.email }}">Email me</a>
         <a class="btn btn-primary" href="#projects">View projects</a>
