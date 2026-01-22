@@ -125,7 +125,7 @@ DATA = {
             "summary": "A physics-based game built with Construct 3 including AdMob and Facebook sharing integrations.",
             "stack": ["Construct 3", "AdMob", "Facebook OAuth"],
             "contribution": "Game design, ad integration, and social sharing implementation.",
-            "image": "/static/projects/trash.jpg",
+            "image": "/static/projects/TrashTamer.png",
             "repo": "https://github.com/YovenBlast/Trash_Tamer_Homepage",
             "demo": "",
             "video_url": "",  # TODO: Add GitHub video URL
@@ -137,7 +137,7 @@ DATA = {
             "summary": "Butane gas detection using MQ4 sensor and ESP8266 with LED alerts and Firebase logging.",
             "stack": ["ESP8266", "MQ4", "Firebase"],
             "contribution": "Wiring, threshold logic, and cloud logging. Provided code to trigger LED on detection.",
-            "image": "/static/projects/mq4.jpg",
+            "image": "/static/projects/butane.jpg",
             "repo": "https://github.com/YovenBlast/app_C-",
             "demo": "",
             "video_url": "",  # TODO: Add GitHub video URL
@@ -149,7 +149,7 @@ DATA = {
             "summary": "A console-based Java application that validates dates, detects leap years, and automatically adjusts time when adding hours, minutes, or seconds.",
             "stack": ["Java", "Scanner", "Algorithms"],
             "contribution": "Built full date-time logic: leap year detection, input validation, automatic rollover of time and date.",
-            "image": "/static/projects/java1.jpg",
+            "image": "/static/projects/DateTime.webp",
             "repo": "https://github.com/YovenBlast/app_java",
             "demo": "",
             "video_url": "",  # TODO: Add GitHub video URL
@@ -796,3 +796,4 @@ def contact():
 
 if __name__ == '__main__':
     app.run(debug=True)
+
